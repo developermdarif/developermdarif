@@ -1,5 +1,9 @@
 ## Hi there 👋
 I am Mohammad Arif Hasan. At present I am working on myself to become a full Stack Web developer and be able to make web applications.
+Right now I have a good knowledge and skill in Html, Css, Css library (Like Tailwind, DaisyUI), Javascript Fundamentals.
+
+🌱 I’m currently learning Javascript DOM manipulation
+⚡ Fun fact: Through my present phase of knowledge I have learned how I can learn things easyly and effectively. I also learned how to approach a problem to solve it.
 
 
 
