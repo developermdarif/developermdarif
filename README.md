@@ -1,11 +1,17 @@
 ## Hi there 👋
+I am Mohammad Arif Hasan. At present I am working on myself to become a full Stack Web developer and be able to make web applications.
+
+
+
+
+
 
 <!--
 **developermdarif/developermdarif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+- 🔭 I’m currently working on Javascript DOM manipulation
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
